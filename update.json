@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "url": "https://github.com/your-user/your-repo/releases/latest",
+  "title": "Доступно обновление RunTime",
+  "description": [
+    "Добавлена система автообновлений с красивой табличкой",
+    "TargetESP и TargetHUD больше не показывают невидимых игроков",
+    "На сервере HolyWorld модули AutoSwap и ClickPearl теперь скрыты",
+    "NoRender больше не убирает эффект слепоты",
+    "Множество мелких исправлений и улучшений стабильности"
+  ]
+}
